@@ -1,0 +1,25 @@
+<view class="container">
+  <view class="header fade-in">
+    <text class="title text-gradient">AI 试卷分析宝</text>
+    <text class="subtitle">AI 试卷分析专家</text>
+  </view>
+
+  <view class="hero-section fade-in">
+    <view class="glass info-card">
+      <text class="info-text">上传试卷图片，AI 为你精准定位薄弱环节，提供针对性的提高建议和练习。</text>
+    </view>
+  </view>
+
+  <view class="action-section fade-in">
+    <button class="btn-primary" bindtap="handleUpload">
+      <view class="btn-content">
+        <text class="btn-icon">📸</text>
+        <text>上传试卷分析</text>
+      </view>
+    </button>
+  </view>
+
+  <view class="footer">
+    <text class="footer-text">Powered by GPT-5.2</text>
+  </view>
+</view>
