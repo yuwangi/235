@@ -1,0 +1,38 @@
+<view class="container">
+  <!-- Custom Navigation Bar -->
+  <view class="nav-bar">
+    <view class="back-btn" bindtap="handleBack">
+      <text class="back-icon">←</text>
+    </view>
+    <text class="nav-title">分析结果</text>
+  </view>
+
+  <scroll-view scroll-y class="content-scroll">
+    <view class="analysis-container fade-in">
+      <view class="image-preview glass" wx:if="{{imagePath}}">
+        <image src="data:image/jpeg;base64,{{imagePath}}" mode="aspectFit" class="preview-img"></image>
+      </view>
+
+      <view class="result-section glass" wx:if="{{result}}">
+        <view class="section-header">
+          <text class="section-title text-gradient">AI 分析报告</text>
+        </view>
+        <view class="result-content">
+          <text class="markdown-text" user-select>{{result}}</text>
+        </view>
+      </view>
+
+      <view class="loading-section" wx:if="{{isLoading}}">
+        <view class="loader-ring"></view>
+        <text class="loading-text">GPT-5.2 正在深度分析中...</text>
+      </view>
+
+      <view class="error-section glass" wx:if="{{error}}">
+        <text class="error-msg">抱歉，分析过程中出现了点问题：{{error}}</text>
+        <button class="btn-primary" bindtap="handleRetry">重新分析</button>
+      </view>
+    </view>
+    
+    <view class="safe-area-inset-bottom"></view>
+  </scroll-view>
+</view>
